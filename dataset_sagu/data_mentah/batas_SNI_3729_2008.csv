@@ -1,0 +1,18 @@
+parameter,satuan,persyaratan,batas,tipe_batas,dipakai_di_data,metode_uji_sni
+Kadar air (b/b),%,maks. 13,13,maksimum,ya,A.6
+Kadar abu (b/b),%,maks. 0.5,0.5,maksimum,ya,A.7
+Kadar pati,%,min. 65,65,minimum,ya,A.8
+Kadar serat kasar (b/b),%,maks. 0.5,0.5,maksimum,ya,A.9
+Kehalusan lolos ayakan 100 mesh (b/b),%,min. 95,95,minimum,ya,A.5
+Derajat asam,ml NaOH 1 N/100 g,maks. 4.0,4.0,maksimum,ya,A.10
+Benda asing,-,tidak ada,,kualitatif,ya (0/1),A.2
+Serangga dalam semua bentuk stadia,-,tidak ada,,kualitatif,ya (0/1),A.3
+Jenis pati lain selain pati sagu,-,tidak ada,,kualitatif,tidak,A.4
+Residu SO2,mg/kg,maks. 30,30,maksimum,tidak (butuh uji laboratorium),A.11
+Timbal (Pb),mg/kg,maks. 1.00,1.00,maksimum,tidak (butuh uji laboratorium),A.12
+Tembaga (Cu),mg/kg,maks. 10.0,10.0,maksimum,tidak (butuh uji laboratorium),A.12
+Raksa (Hg),mg/kg,maks. 0.05,0.05,maksimum,tidak (butuh uji laboratorium),A.12
+Arsen (As),mg/kg,maks. 0.50,0.50,maksimum,tidak (butuh uji laboratorium),A.13
+Angka lempeng total,koloni/g,maks. 10^6,1000000,maksimum,tidak (butuh uji laboratorium),A.14
+E. coli,APM/g,maks. 10,10,maksimum,tidak (butuh uji laboratorium),A.14
+Kapang,koloni/g,maks. 10^4,10000,maksimum,tidak (butuh uji laboratorium),A.14

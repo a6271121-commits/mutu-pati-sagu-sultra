@@ -1,0 +1,16 @@
+{
+ "mean": {
+  "kadar_air": 12.9372,
+  "kadar_abu": 0.4506,
+  "kadar_pati": 69.4827,
+  "serat_kasar": 0.4424,
+  "kehalusan": 95.9403
+ },
+ "std": {
+  "kadar_air": 1.6869,
+  "kadar_abu": 0.1065,
+  "kadar_pati": 4.3157,
+  "serat_kasar": 0.1012,
+  "kehalusan": 1.8746
+ }
+}

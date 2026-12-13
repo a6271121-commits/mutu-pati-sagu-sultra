@@ -1,0 +1,20 @@
+{
+ "baris_awal": 1500,
+ "nilai_kosong": 0,
+ "id_duplikat": 0,
+ "baris_duplikat_isi": 0,
+ "nilai_di_luar_rentang_fisik": 0,
+ "baris_akhir": 1500,
+ "jumlah_latih": 1200,
+ "jumlah_uji": 300,
+ "kelas_latih": {
+  "Perbaikan": 486,
+  "Lulus": 441,
+  "Ditolak": 273
+ },
+ "kelas_uji": {
+  "Perbaikan": 121,
+  "Lulus": 111,
+  "Ditolak": 68
+ }
+}

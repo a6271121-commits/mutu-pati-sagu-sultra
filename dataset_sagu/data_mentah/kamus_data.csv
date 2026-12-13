@@ -1,0 +1,12 @@
+kolom,tipe,satuan,peran,keterangan
+id_sampel,teks,-,pengenal,"Nomor sampel sintetis SGU-0001 sampai SGU-1500"
+kadar_air,desimal,% b/b,fitur model,"Kadar air diamati (nilai sebenarnya + galat pengukuran RSD 2%)"
+kadar_abu,desimal,% b/b,fitur model,"Kadar abu diamati (galat pengukuran RSD 3%)"
+kadar_pati,desimal,%,fitur model,"Kadar pati diamati (galat 2%)"
+serat_kasar,desimal,% b/b,fitur model,"Serat kasar diamati (galat 3%)"
+kehalusan,desimal,% lolos 100 mesh,fitur model,"Kehalusan diamati (galat 1%)"
+derajat_asam,desimal,ml NaOH 1 N/100 g,fitur aturan,"Hanya dipakai mesin aturan, tidak masuk model"
+benda_asing,biner,0/1,fitur aturan,"1 = ada benda asing"
+serangga,biner,0/1,fitur aturan,"1 = ada serangga"
+mutu,kategori,-,label,"Lulus / Perbaikan / Ditolak (definisi di README)"
+mutu_kode,bilangan bulat,-,label (olahan),"0 = Lulus, 1 = Perbaikan, 2 = Ditolak (hanya di data olahan)"
